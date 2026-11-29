@@ -44,8 +44,8 @@ if (container) {
   function animate() {
     requestAnimationFrame(animate);
 
-    object.rotation.x += 0.003;
-    object.rotation.y += 0.006;
+    object.rotation.x += 0.001;
+    object.rotation.y += 0.002;
 
     renderer.render(scene, camera);
   }
